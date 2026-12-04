@@ -1,33 +1,13 @@
 {
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-03T21:15:16.780Z",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T05:03:40.840Z",
   "inspirations": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "items": [
       {
-        "title": "独居日记",
+        "title": "周末城市漫步",
         "tag": "生活",
-        "desc": "一个人生活的小确幸"
-      },
-      {
-        "title": "理财入门",
-        "tag": "财经",
-        "desc": "月薪3000如何存钱"
-      },
-      {
-        "title": "宠物日常",
-        "tag": "萌宠",
-        "desc": "狗狗第一次见雪的反应太搞笑"
-      },
-      {
-        "title": "读书笔记分享",
-        "tag": "知识",
-        "desc": "本月最爱书单金句摘录"
-      },
-      {
-        "title": "手作时光",
-        "tag": "手作",
-        "desc": "周末陶艺体验治愈慢生活"
+        "desc": "小众打卡地治愈系vlog"
       },
       {
         "title": "手账排版教程",
@@ -45,38 +25,40 @@
         "desc": "新手必养的10种室内植物"
       },
       {
-        "title": "下班后的副业收入",
-        "tag": "副业",
-        "desc": "普通人可做的5种副业真实收入"
+        "title": "读书笔记分享",
+        "tag": "知识",
+        "desc": "本月最爱书单金句摘录"
       },
       {
-        "title": "职场穿搭",
-        "tag": "职场",
-        "desc": "办公室穿搭专业时尚"
+        "title": "居家健身",
+        "tag": "运动",
+        "desc": "无需器械全身燃脂21天效果记录"
+      },
+      {
+        "title": "读书分享",
+        "tag": "知识",
+        "desc": "改变人生的3本书每本都值得"
+      },
+      {
+        "title": "咖啡日记",
+        "tag": "美食",
+        "desc": "周末咖啡馆手冲入门教程"
+      },
+      {
+        "title": "AI工具体验",
+        "tag": "科技",
+        "desc": "最新AI工具真实使用感受"
+      },
+      {
+        "title": "独处的乐趣",
+        "tag": "生活",
+        "desc": "一个人看电影吃火锅的快乐"
       }
     ]
   },
   "videos": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "items": [
-      {
-        "hotspot": "社会新闻热点",
-        "original": "某社会事件引发广泛关注",
-        "ideas": [
-          "事件时间线梳理",
-          "专家观点分析解读",
-          "科普延伸知识讲解"
-        ]
-      },
-      {
-        "hotspot": "新能源汽车爆发",
-        "original": "新能源车销量创新高",
-        "ideas": [
-          "新能源车深度测评",
-          "充电设施体验",
-          "车主真实用车感受"
-        ]
-      },
       {
         "hotspot": "国货品牌崛起",
         "original": "某国货品牌海外走红",
@@ -87,15 +69,6 @@
         ]
       },
       {
-        "hotspot": "短视频电商新玩法",
-        "original": "直播带货新模式兴起",
-        "ideas": [
-          "无人直播运营技巧",
-          "短视频引流电商方法",
-          "私域变现路径探索"
-        ]
-      },
-      {
         "hotspot": "远程办公常态化",
         "original": "越来越多企业采用混合办公模式",
         "ideas": [
@@ -103,24 +76,61 @@
           "不同职业远程真实一天",
           "远程设备选购指南"
         ]
+      },
+      {
+        "hotspot": "环保生活方式",
+        "original": "低碳生活成为新趋势",
+        "ideas": [
+          "24小时零废弃挑战",
+          "环保好物测评体验",
+          "传统消费vs极简生活"
+        ]
+      },
+      {
+        "hotspot": "社会新闻热点",
+        "original": "某社会事件引发广泛关注",
+        "ideas": [
+          "事件时间线梳理",
+          "专家观点分析解读",
+          "科普延伸知识讲解"
+        ]
+      },
+      {
+        "hotspot": "热门影视剧结局",
+        "original": "某大结局引发观众讨论",
+        "ideas": [
+          "替代结局剪辑创作",
+          "深度解析角色动机",
+          "街头采访观众看法"
+        ]
       }
     ]
   },
   "frontend": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "news": [
       {
-        "title": "Prelude 9B open European model",
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
         "source": "Hacker News",
-        "url": "https://openeurollm.eu/blog/prelude-announcement"
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
       },
       {
-        "title": "NixOS 26.11",
+        "title": "I quit big tech to build with AI",
         "source": "Hacker News",
-        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+        "url": "https://drawsolve.com/blog/building-with-ai"
       },
       {
-        "title": "How Far Behind Are Open-Weight Models?",
+        "title": "Qwen4-35B-A3B",
+        "source": "Hacker News",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "source": "Hacker News",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      },
+      {
+        "title": "How far behind are open-weight models?",
         "source": "Hacker News",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
       },
@@ -130,24 +140,14 @@
         "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
       },
       {
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "source": "Hacker News",
-        "url": "https://tailscale.com/blog/pqc-key-exchange"
-      },
-      {
-        "title": "Laravel for COBOL",
-        "source": "Hacker News",
-        "url": "https://github.com/pihedy/laravel-cobol"
+        "title": "🔥 marko - A declarative, HTML-based language that makes building web apps fun",
+        "source": "GitHub Trending",
+        "url": "https://github.com/marko-js/marko"
       },
       {
         "title": "🔥 neo - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.",
         "source": "GitHub Trending",
         "url": "https://github.com/neomjs/neo"
-      },
-      {
-        "title": "🔥 origami - Monorepo for the primary Web Origami packages",
-        "source": "GitHub Trending",
-        "url": "https://github.com/WebOrigami/origami"
       }
     ],
     "learningPlan": [
@@ -158,7 +158,7 @@
     ]
   },
   "exercise": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "gufa": [
       {
         "title": "八段锦完整版",
@@ -226,54 +226,54 @@
   },
   "hotSearch": [
     {
-      "title": "日本右翼在中使馆外闹事高喊辱华口号",
-      "hot": "22569745",
-      "url": "https://www.toutiao.com/trending/7715065021989916196/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715065021989916196%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9C%A8%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%A4%96%E9%97%B9%E4%BA%8B%E9%AB%98%E5%96%8A%E8%BE%B1%E5%8D%8E%E5%8F%A3%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7715065021989916196"
+      "title": "义务教育免试就近入学全面落地",
+      "hot": "27981948",
+      "url": "https://www.toutiao.com/trending/7715288829477322779/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715288829477322779%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%85%8D%E8%AF%95%E5%B0%B1%E8%BF%91%E5%85%A5%E5%AD%A6%E5%85%A8%E9%9D%A2%E8%90%BD%E5%9C%B0%22%7D&rank=&style_id=40132&topic_id=7715288829477322779"
     },
     {
-      "title": "40秒回顾那威生平",
-      "hot": "20421949",
-      "url": "https://www.toutiao.com/trending/7715075335154306570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715075335154306570%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2240%E7%A7%92%E5%9B%9E%E9%A1%BE%E9%82%A3%E5%A8%81%E7%94%9F%E5%B9%B3%22%7D&rank=&style_id=40132&topic_id=7715075335154306570"
+      "title": "金正恩结束访华 站车门前挥手作别",
+      "hot": "25319114",
+      "url": "https://www.toutiao.com/article/7715243934259921451"
     },
     {
-      "title": "“冰雪+”乘数效应持续释放",
-      "hot": "18478544",
-      "url": "https://www.toutiao.com/article/7714993068029592083"
+      "title": "非遗万象 美美与共",
+      "hot": "22909682",
+      "url": "https://www.toutiao.com/article/7715058632248820239"
     },
     {
-      "title": "悉尼华人一家四口24小时内相继离世",
-      "hot": "16720078",
-      "url": "https://www.toutiao.com/trending/7714600565539356698/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714600565539356698%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%82%89%E5%B0%BC%E5%8D%8E%E4%BA%BA%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A324%E5%B0%8F%E6%97%B6%E5%86%85%E7%9B%B8%E7%BB%A7%E7%A6%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7714600565539356698"
+      "title": "香港劳力士大劫案7名嫌犯被捕",
+      "hot": "20729537",
+      "url": "https://www.toutiao.com/trending/7714500831852199978/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714500831852199978%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A6%99%E6%B8%AF%E5%8A%B3%E5%8A%9B%E5%A3%AB%E5%A4%A7%E5%8A%AB%E6%A1%887%E5%90%8D%E5%AB%8C%E7%8A%AF%E8%A2%AB%E6%8D%95%22%7D&rank=&style_id=40132&topic_id=7714500831852199978"
     },
     {
-      "title": "村民救助天鹅其中一只与家鹅生下蛋",
-      "hot": "15128952",
-      "url": "https://www.toutiao.com/trending/7715084367714976307/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715084367714976307%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%91%E6%B0%91%E6%95%91%E5%8A%A9%E5%A4%A9%E9%B9%85%E5%85%B6%E4%B8%AD%E4%B8%80%E5%8F%AA%E4%B8%8E%E5%AE%B6%E9%B9%85%E7%94%9F%E4%B8%8B%E8%9B%8B%22%7D&rank=&style_id=40132&topic_id=7715084367714976307"
+      "title": "特朗普对比中美基建速度",
+      "hot": "18756861",
+      "url": "https://www.toutiao.com/trending/7715214011557544499/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715214011557544499%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E6%AF%94%E4%B8%AD%E7%BE%8E%E5%9F%BA%E5%BB%BA%E9%80%9F%E5%BA%A6%22%7D&rank=&style_id=40132&topic_id=7715214011557544499"
     },
     {
-      "title": "睡眠出现这些表现可能是血稠",
-      "hot": "13689242",
-      "url": "https://www.toutiao.com/trending/7714851579526135834/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714851579526135834%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9D%A1%E7%9C%A0%E5%87%BA%E7%8E%B0%E8%BF%99%E4%BA%9B%E8%A1%A8%E7%8E%B0%E5%8F%AF%E8%83%BD%E6%98%AF%E8%A1%80%E7%A8%A0%22%7D&rank=&style_id=40132&topic_id=7714851579526135834"
+      "title": "张展硕破尘封14年世界纪录夺冠",
+      "hot": "16971909",
+      "url": "https://www.toutiao.com/trending/7714477552966107172/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714477552966107172%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E5%B0%98%E5%B0%8114%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0%22%7D&rank=&style_id=40132&topic_id=7714477552966107172"
     },
     {
-      "title": "中国广联演员委员会悼念那威",
-      "hot": "12386538",
-      "url": "https://www.toutiao.com/trending/7715084533900676635/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715084533900676635%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E5%B9%BF%E8%81%94%E6%BC%94%E5%91%98%E5%A7%94%E5%91%98%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%82%A3%E5%A8%81%22%7D&rank=&style_id=40132&topic_id=7715084533900676635"
+      "title": "华为第二代超薄手机开售",
+      "hot": "15356819",
+      "url": "https://www.toutiao.com/trending/7712725210717241906/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712725210717241906%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E7%AC%AC%E4%BA%8C%E4%BB%A3%E8%B6%85%E8%96%84%E6%89%8B%E6%9C%BA%E5%BC%80%E5%94%AE%22%7D&rank=&style_id=40132&topic_id=7712725210717241906"
     },
     {
-      "title": "这种洗碗布不要使用",
-      "hot": "11207803",
-      "url": "https://www.toutiao.com/trending/7714661752676352538/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714661752676352538%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E7%A7%8D%E6%B4%97%E7%A2%97%E5%B8%83%E4%B8%8D%E8%A6%81%E4%BD%BF%E7%94%A8%22%7D&rank=&style_id=40132&topic_id=7714661752676352538"
+      "title": "比亚迪：在智驾领域将全球领先",
+      "hot": "13895424",
+      "url": "https://www.toutiao.com/trending/7715050770140201481/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715050770140201481%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A%E5%9C%A8%E6%99%BA%E9%A9%BE%E9%A2%86%E5%9F%9F%E5%B0%86%E5%85%A8%E7%90%83%E9%A2%86%E5%85%88%22%7D&rank=&style_id=40132&topic_id=7715050770140201481"
     },
     {
-      "title": "央行将开展8000亿买断式逆回购操作",
-      "hot": "10141240",
-      "url": "https://www.toutiao.com/trending/7714177530017841674/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714177530017841674%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%AE%E8%A1%8C%E5%B0%86%E5%BC%80%E5%B1%958000%E4%BA%BF%E4%B9%B0%E6%96%AD%E5%BC%8F%E9%80%86%E5%9B%9E%E8%B4%AD%E6%93%8D%E4%BD%9C%22%7D&rank=&style_id=40132&topic_id=7714177530017841674"
+      "title": "日民众上街喊话煽动仇华的议员辞职",
+      "hot": "12573100",
+      "url": "https://www.toutiao.com/trending/7714862062677295158/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714862062677295158%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%B0%91%E4%BC%97%E4%B8%8A%E8%A1%97%E5%96%8A%E8%AF%9D%E7%85%BD%E5%8A%A8%E4%BB%87%E5%8D%8E%E7%9A%84%E8%AE%AE%E5%91%98%E8%BE%9E%E8%81%8C%22%7D&rank=&style_id=40132&topic_id=7714862062677295158"
     },
     {
-      "title": "中国第十家军工巨头成立有何重任",
-      "hot": "9176173",
-      "url": "https://www.toutiao.com/trending/7715022336449056265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715022336449056265%22%2C%22hot_board_impr_id%22%3A%2220261204051516032643D8E0765757D279%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E7%AC%AC%E5%8D%81%E5%AE%B6%E5%86%9B%E5%B7%A5%E5%B7%A8%E5%A4%B4%E6%88%90%E7%AB%8B%E6%9C%89%E4%BD%95%E9%87%8D%E4%BB%BB%22%7D&rank=&style_id=40132&topic_id=7715022336449056265"
+      "title": "马斯克2025年度薪酬约1580亿美元",
+      "hot": "11376611",
+      "url": "https://www.toutiao.com/trending/7715270870239724082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715270870239724082%22%2C%22hot_board_impr_id%22%3A%22202612041303404E89E1CA296CAC11A3F8%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E6%96%AF%E5%85%8B2025%E5%B9%B4%E5%BA%A6%E8%96%AA%E9%85%AC%E7%BA%A61580%E4%BA%BF%E7%BE%8E%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7715270870239724082"
     }
   ]
 }
