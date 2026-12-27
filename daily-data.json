@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T11:01:08.248Z",
+  "updatedAt": "2026-12-27T16:51:13.480Z",
   "inspirations": {
     "date": "2026-12-27",
     "items": [
       {
-        "title": "深夜食堂",
-        "tag": "美食",
-        "desc": "深夜治愈系美食合集"
+        "title": "职场新人避坑指南",
+        "tag": "职场",
+        "desc": "新人入职第一月真实经历避坑清单"
       },
       {
         "title": "30分钟快手晚餐",
@@ -15,29 +15,29 @@
         "desc": "上班族必备快手菜谱摆盘精致"
       },
       {
-        "title": "独处的乐趣",
-        "tag": "生活",
-        "desc": "一个人看电影吃火锅的快乐"
-      },
-      {
-        "title": "AI工具体验",
-        "tag": "科技",
-        "desc": "最新AI工具真实使用感受"
-      },
-      {
         "title": "摄影入门",
         "tag": "摄影",
         "desc": "手机也能拍出大片"
       },
       {
-        "title": "手工皮具",
-        "tag": "手作",
-        "desc": "从零制作一个钱包"
+        "title": "情绪管理",
+        "tag": "心理",
+        "desc": "上班族减压5个小方法"
       },
       {
-        "title": "职场新人避坑指南",
-        "tag": "职场",
-        "desc": "新人入职第一月真实经历避坑清单"
+        "title": "英语学习",
+        "tag": "教育",
+        "desc": "每天15分钟英语口语进步"
+      },
+      {
+        "title": "深夜食堂",
+        "tag": "美食",
+        "desc": "深夜治愈系美食合集"
+      },
+      {
+        "title": "健身小白入门",
+        "tag": "运动",
+        "desc": "零基础健身第一周真实反馈"
       },
       {
         "title": "咖啡日记",
@@ -45,14 +45,14 @@
         "desc": "周末咖啡馆手冲入门教程"
       },
       {
-        "title": "猫咪日常大赏",
-        "tag": "萌宠",
-        "desc": "喵主子一天搞笑瞬间合集"
+        "title": "居家健身",
+        "tag": "运动",
+        "desc": "无需器械全身燃脂21天效果记录"
       },
       {
-        "title": "骑行日记",
-        "tag": "运动",
-        "desc": "城市骑行路线推荐"
+        "title": "AI工具体验",
+        "tag": "科技",
+        "desc": "最新AI工具真实使用感受"
       }
     ]
   },
@@ -69,39 +69,39 @@
         ]
       },
       {
+        "hotspot": "热门影视剧结局",
+        "original": "某大结局引发观众讨论",
+        "ideas": [
+          "替代结局剪辑创作",
+          "深度解析角色动机",
+          "街头采访观众看法"
+        ]
+      },
+      {
+        "hotspot": "环保生活方式",
+        "original": "低碳生活成为新趋势",
+        "ideas": [
+          "24小时零废弃挑战",
+          "环保好物测评体验",
+          "传统消费vs极简生活"
+        ]
+      },
+      {
+        "hotspot": "AI工具新突破",
+        "original": "最新AI模型发布引发热议",
+        "ideas": [
+          "AI vs 人工同一任务对比挑战",
+          "AI创意实验生成艺术作品",
+          "AI科普系列通俗易懂"
+        ]
+      },
+      {
         "hotspot": "国货品牌崛起",
         "original": "某国货品牌海外走红",
         "ideas": [
           "中外品牌深度测评",
           "国货品牌故事挖掘",
           "支持国货挑战发起"
-        ]
-      },
-      {
-        "hotspot": "网红美食探店翻车",
-        "original": "某网红餐厅实际与视频不符",
-        "ideas": [
-          "实测验证真实记录体验",
-          "科普网红营销套路",
-          "反套路讽刺剧本创作"
-        ]
-      },
-      {
-        "hotspot": "社会新闻热点",
-        "original": "某社会事件引发广泛关注",
-        "ideas": [
-          "事件时间线梳理",
-          "专家观点分析解读",
-          "科普延伸知识讲解"
-        ]
-      },
-      {
-        "hotspot": "元宇宙概念升温",
-        "original": "VR/AR技术新突破",
-        "ideas": [
-          "VR体验真实测评",
-          "元宇宙科普通俗易懂",
-          "虚拟社交真实体验"
         ]
       }
     ]
@@ -110,14 +110,24 @@
     "date": "2026-12-27",
     "news": [
       {
-        "title": "Dav1d 1.6.0 Concorde",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
         "source": "Hacker News",
-        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
+        "url": "https://eprint.iacr.org/2026/3595"
       },
       {
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
         "source": "Hacker News",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      },
+      {
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "source": "Hacker News",
+        "url": "https://tinyapps.org/"
+      },
+      {
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "source": "Hacker News",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
       },
       {
         "title": "Asahi Linux Progress Linux 7.4",
@@ -125,19 +135,9 @@
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
       },
       {
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "title": "He was one of the World's most wanted men. So he bought a west African country",
         "source": "Hacker News",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "source": "Hacker News",
-        "url": "https://www.nippon.com/en/articles/-/58275"
-      },
-      {
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-        "source": "Hacker News",
-        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+        "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
       },
       {
         "title": "🔥 taste-skill - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
@@ -145,9 +145,9 @@
         "url": "https://github.com/Leonxlnx/taste-skill"
       },
       {
-        "title": "🔥 neo - Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.",
+        "title": "🔥 dufs-material-assets - dufs 的 Material Design 风格自定义前端界面，添加了一些额外的功能。(Alternative frontend assets for dufs in material design with additional features.) ↓链接是演示站↓",
         "source": "GitHub Trending",
-        "url": "https://github.com/neomjs/neo"
+        "url": "https://github.com/TransparentLC/dufs-material-assets"
       }
     ],
     "learningPlan": [
@@ -226,54 +226,54 @@
   },
   "hotSearch": [
     {
-      "title": "金价或创2013年以来最大年度跌幅",
-      "hot": "5081375",
-      "url": "https://www.toutiao.com/trending/7723642920053509686/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723642920053509686%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E4%BB%B7%E6%88%96%E5%88%9B2013%E5%B9%B4%E4%BB%A5%E6%9D%A5%E6%9C%80%E5%A4%A7%E5%B9%B4%E5%BA%A6%E8%B7%8C%E5%B9%85%22%7D&rank=&style_id=40132&topic_id=7723642920053509686"
+      "title": "幽门螺杆菌致癌量排第一",
+      "hot": "8135579",
+      "url": "https://www.toutiao.com/trending/7723428213858402342/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723428213858402342%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E7%AC%AC%E4%B8%80%22%7D&rank=&style_id=40132&topic_id=7723428213858402342"
     },
     {
-      "title": "鲁比奥为何在古巴问题上踩刹车",
-      "hot": "4597818",
-      "url": "https://www.toutiao.com/trending/7723899775862443570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723899775862443570%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%B2%81%E6%AF%94%E5%A5%A5%E4%B8%BA%E4%BD%95%E5%9C%A8%E5%8F%A4%E5%B7%B4%E9%97%AE%E9%A2%98%E4%B8%8A%E8%B8%A9%E5%88%B9%E8%BD%A6%22%7D&rank=&style_id=40132&topic_id=7723899775862443570"
+      "title": "演员张磊称399元苹果与4元的味道一样",
+      "hot": "7361376",
+      "url": "https://www.toutiao.com/trending/7723936622832501298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723936622832501298%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%BC%94%E5%91%98%E5%BC%A0%E7%A3%8A%E7%A7%B0399%E5%85%83%E8%8B%B9%E6%9E%9C%E4%B8%8E4%E5%85%83%E7%9A%84%E5%91%B3%E9%81%93%E4%B8%80%E6%A0%B7%22%7D&rank=&style_id=40132&topic_id=7723936622832501298"
     },
     {
-      "title": "新场景新业态 北方冰雪游持续升温",
-      "hot": "4160278",
-      "url": "https://www.toutiao.com/article/7723573297258054171"
+      "title": "前11个月 高技术产业引资同比增长26.5%",
+      "hot": "6660849",
+      "url": "https://www.toutiao.com/article/7723570720516719140"
     },
     {
-      "title": "36岁百万粉丝网红小李教练心梗去世",
-      "hot": "3764375",
-      "url": "https://www.toutiao.com/trending/7723609023072862771/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723609023072862771%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2236%E5%B2%81%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7723609023072862771"
+      "title": "古巴驻法大使：我们会保卫祖国",
+      "hot": "6026985",
+      "url": "https://www.toutiao.com/trending/7723879409301094962/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723879409301094962%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E9%A9%BB%E6%B3%95%E5%A4%A7%E4%BD%BF%EF%BC%9A%E6%88%91%E4%BB%AC%E4%BC%9A%E4%BF%9D%E5%8D%AB%E7%A5%96%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7723879409301094962"
+    },
+    {
+      "title": "茅台董事长：少喝酒喝好酒将成主流",
+      "hot": "5453442",
+      "url": "https://www.toutiao.com/trending/7723935509236384265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723935509236384265%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8C%85%E5%8F%B0%E8%91%A3%E4%BA%8B%E9%95%BF%EF%BC%9A%E5%B0%91%E5%96%9D%E9%85%92%E5%96%9D%E5%A5%BD%E9%85%92%E5%B0%86%E6%88%90%E4%B8%BB%E6%B5%81%22%7D&rank=&style_id=40132&topic_id=7723935509236384265"
+    },
+    {
+      "title": "比亚迪为三百万用户免费升级城市领航",
+      "hot": "4934478",
+      "url": "https://www.toutiao.com/trending/7723969674648273418/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%223%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723969674648273418%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AF%94%E4%BA%9A%E8%BF%AA%E4%B8%BA%E4%B8%89%E7%99%BE%E4%B8%87%E7%94%A8%E6%88%B7%E5%85%8D%E8%B4%B9%E5%8D%87%E7%BA%A7%E5%9F%8E%E5%B8%82%E9%A2%86%E8%88%AA%22%7D&rank=&style_id=40132&topic_id=7723969674648273418"
     },
     {
       "title": "美国为何60年来极限施压古巴",
-      "hot": "3406147",
-      "url": "https://www.toutiao.com/trending/7723876452495609395/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723876452495609395%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%9560%E5%B9%B4%E6%9D%A5%E6%9E%81%E9%99%90%E6%96%BD%E5%8E%8B%E5%8F%A4%E5%B7%B4%22%7D&rank=&style_id=40132&topic_id=7723876452495609395"
+      "hot": "4464900",
+      "url": "https://www.toutiao.com/trending/7723876452495609395/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723876452495609395%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%9560%E5%B9%B4%E6%9D%A5%E6%9E%81%E9%99%90%E6%96%BD%E5%8E%8B%E5%8F%A4%E5%B7%B4%22%7D&rank=&style_id=40132&topic_id=7723876452495609395"
     },
     {
-      "title": "幽门螺杆菌致癌量排第一",
-      "hot": "3082010",
-      "url": "https://www.toutiao.com/trending/7723428213858402342/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723428213858402342%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E7%AC%AC%E4%B8%80%22%7D&rank=&style_id=40132&topic_id=7723428213858402342"
+      "title": "36岁百万粉丝网红小李教练心梗去世",
+      "hot": "4040009",
+      "url": "https://www.toutiao.com/trending/7723609023072862771/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723609023072862771%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2236%E5%B2%81%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E7%BD%91%E7%BA%A2%E5%B0%8F%E6%9D%8E%E6%95%99%E7%BB%83%E5%BF%83%E6%A2%97%E5%8E%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7723609023072862771"
     },
     {
-      "title": "以色列百余名前政要为何警告内战风险",
-      "hot": "2788718",
-      "url": "https://www.toutiao.com/trending/7723752630573154842/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723752630573154842%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%A5%E8%89%B2%E5%88%97%E7%99%BE%E4%BD%99%E5%90%8D%E5%89%8D%E6%94%BF%E8%A6%81%E4%B8%BA%E4%BD%95%E8%AD%A6%E5%91%8A%E5%86%85%E6%88%98%E9%A3%8E%E9%99%A9%22%7D&rank=&style_id=40132&topic_id=7723752630573154842"
+      "title": "华晨宇肋骨摔断了",
+      "hot": "3655551",
+      "url": "https://www.toutiao.com/trending/7722730183450509350/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722730183450509350%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%91%94%E6%96%AD%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7722730183450509350"
     },
     {
-      "title": "美军要对古巴动手了吗",
-      "hot": "2523336",
-      "url": "https://www.toutiao.com/trending/7723891798371733053/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723891798371733053%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%86%9B%E8%A6%81%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E4%BA%86%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7723891798371733053"
-    },
-    {
-      "title": "机构：A股向下有底格局不变",
-      "hot": "2283209",
-      "url": "https://www.toutiao.com/trending/7723049344064159787/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723049344064159787%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9C%BA%E6%9E%84%EF%BC%9AA%E8%82%A1%E5%90%91%E4%B8%8B%E6%9C%89%E5%BA%95%E6%A0%BC%E5%B1%80%E4%B8%8D%E5%8F%98%22%7D&rank=&style_id=40132&topic_id=7723049344064159787"
-    },
-    {
-      "title": "那英唱了王菲的《主角》",
-      "hot": "2065933",
-      "url": "https://www.toutiao.com/trending/7722659901629202473/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722659901629202473%22%2C%22hot_board_impr_id%22%3A%2220261227190108C648BDCB950CBEFBBD43%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%82%A3%E8%8B%B1%E5%94%B1%E4%BA%86%E7%8E%8B%E8%8F%B2%E7%9A%84%E3%80%8A%E4%B8%BB%E8%A7%92%E3%80%8B%22%7D&rank=&style_id=40132&topic_id=7722659901629202473"
+      "title": "美军大批空中加油机调往佛罗里达",
+      "hot": "3307679",
+      "url": "https://www.toutiao.com/trending/7723439185381917234/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227723439185381917234%22%2C%22hot_board_impr_id%22%3A%2220261228005113766056A8901E9AFB7538%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%86%9B%E5%A4%A7%E6%89%B9%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E8%B0%83%E5%BE%80%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%22%7D&rank=&style_id=40132&topic_id=7723439185381917234"
     }
   ]
 }
